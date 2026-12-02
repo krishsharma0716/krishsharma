@@ -7,10 +7,11 @@ const DAYS = {
   },
   2:{
     title:"Day 2. I apologize about the delay my love.",
-    html: '<p>HOT FRICKING COCOCOOCOCOCOCOCOCOCOCOOCOCOCOCO</p>' +
-      '<p>Use ze code after u order at checkout for free choc</p>' +
-      '<img>Starbucks-Holiday25-FrozenPeppermintHotChocolate.jpg.webp</img>' +
-      '<img>Screenshot 2026-12-02 at 15.01.19.png</img>'
-
+    html: `
+      <p>HOT FRICKING COCOCOOCOCOCOCOCOCOCOCOOCOCOCOCO</p>
+      <p>Use ze code after u order at checkout for free choc</p>
+      <img src="Screenshot 2026-12-02 at 15.01.19.png" alt="Peppermint hot chocolate">
+      <img src="Starbucks-Holiday25-FrozenPeppermintHotChocolate.jpg.webp" alt="Code">
+    `
   }
 };
