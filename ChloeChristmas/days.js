@@ -55,13 +55,5 @@ const DAYS = {
     22. I love you my bozo<br>
   </blockquote>
       `
-  },
-  4:{
-    title:"Day 4: A 4 Leafed Luck for Thy :)",
-    html:`
-    <p>I wish you the luckiest day, week, month, year, decade, century, and life. I love you :)</p>
-    <p>Small clover I drew for you below :p</p>
-    <img src="Screenshot 2026-12-03 at 11.03.58 PM.png" alt="Code">
-    `
   }
 };
