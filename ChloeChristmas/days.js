@@ -57,7 +57,7 @@ const DAYS = {
       `
   },
   4:{
-    title:"Day 4: A 4 Leafed Luck for Thy :)"
+    title:"Day 4: A 4 Leafed Luck for Thy :)",
     html:`
     <p>I wish you the luckiest day, week, month, year, decade, century, and life. I love you :)</p>
     <p>Small clover I drew for you below :p</p>
