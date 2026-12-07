@@ -84,7 +84,7 @@ const DAYS = {
     `,
 
     init() {
-      const pics = ["pic1.jpg", "pic2.jpg", "pic3.jpg", "pic4.jpg", "pic5.jpg", "pic6.jpg"];
+      const pics = ["pic - 1.jpg", "pic - 2.jpg", "pic - 3.jpg", "pic - 4.jpg", "pic - 5.jpg", "pic - 6.jpg"];
       const picEl = document.getElementById("petal-pic");
 
       document.querySelectorAll(".leaf").forEach((leaf) => {
