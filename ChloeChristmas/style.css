@@ -87,3 +87,53 @@ h1 {
   position: absolute; top: 8px; right: 12px;
   background: none; border: none; font-size: 1.5rem; cursor: pointer;
 }
+
+/* ---------- Day 3: clover ---------- */
+.clover {
+  position: relative;          /* hotspots are positioned relative to this box */
+  width: min(320px, 85%);
+  margin: 0 auto;
+}
+.clover img {
+  width: 100%;
+  display: block;              /* removes a small gap under images */
+}
+
+.leaf {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  /* outline: 2px dashed red; */   /* uncomment to see the hotspots */
+}
+.leaf:hover { background: rgba(255, 255, 255, 0.12); }
+
+.leaf.found {
+  background: radial-gradient(circle, rgba(232, 198, 90, 0.6), transparent 70%);
+  animation: pop 0.4s ease-out;
+}
+@keyframes pop {
+  0%   { transform: scale(0.6); }
+  60%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+#charm { min-height: 1.5em; font-size: 1.1rem; }   /* reserves space so the layout doesn't jump */
+
+/* ---------- Picture popup (lightbox) ---------- */
+#lightbox {
+  position: fixed; inset: 0;          /* cover the whole screen */
+  background: rgba(0, 0, 0, 0.85);    /* darker than the flower popup's overlay */
+  display: flex; align-items: center; justify-content: center;
+  z-index: 10;                        /* always above the flower popup */
+  cursor: zoom-out;
+}
+#lightbox img {
+  max-width: 90vw;                    /* never wider than 90% of the screen */
+  max-height: 85vh;                   /* never taller than 85% */
+  border-radius: 10px;
+  animation: pop 0.3s ease-out;       /* reuses your clover pop animation */
+}

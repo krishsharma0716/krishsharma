@@ -6,6 +6,7 @@
 // McDonald Gift Card
 // Virtual baby monkey
 
+
 //Gift Ideas:
 // Heated Blanket Robe
 // Handmade smth
@@ -64,4 +65,35 @@ const DAYS = {
     <img src="Screenshot 2026-12-03 at 11.03.58 PM.png" alt="Code">
     `
   },
+  5:{
+    title:"Day 5: A flower for ze Chloe",
+    html:`
+      <p>Tap each tulip petal for a prize!</p>
+
+      <div class = "flower">
+            <img src="tulip-species.jpg" alt = "tulip :p">
+            <button class = "flower" data-petal = "0" style"top:0; left:50%; width: 22%; height:30%; transform: rotate(0deg);"></button>
+            <button class = "flower" data-petal = "1" style"top:2%; left:20%; width: 15%; height:20%; transform: rotate(-45deg);"></button>
+            <button class = "flower" data-petal = "2" style"top:65%; left:85%; width: 20%; height:25%; transform: rotate(-115deg);"></button>
+            <button class = "flower" data-petal = "3" style"top:60%; left:50%; width: 22%; height:30%; transform: rotate(0deg);"></button>
+            <button class = "flower" data-petal = "4" style"top:60%; left:60%; width: 23%; height:25%; transform: rotate(125deg);"></button>
+            <button class = "flower" data-petal = "5" style"top:30%; left:70%; width: 22%; height:30%; transform: rotate(45deg);"></button>
+      </div>
+
+      <img id = "petal-pic" class = "hidden" alt = "">
+    `,
+
+    init() {
+      const pics = ["pic1.jpg", "pic2.jpg", "pic3.jpg", "pic4.jpg", "pic5.jpg", "pic6.jpg"];
+      const picEl = document.getElementById("petal-pic");
+
+      document.querySelectorAll(".leaf").forEach((leaf) => {
+        leaf.addEventListener("click", () => {
+          const i = Number(leaf.dataset.leaf);
+          showPic(pics[i]);                 // open that petal's picture in the popup
+          leaf.classList.add("found");
+        });
+      });
+    }
+  }
 };

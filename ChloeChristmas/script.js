@@ -26,6 +26,8 @@ function openDay(day) {
     ? `<h2>${entry.title}</h2>${entry.html}`
     : `<p>Nothing here yet 👀</p>`;
   modal.classList.remove("hidden");
+
+  if (entry && entry.init) entry.init();   // NEW: run day-specific JS
 }
 function closeModal() { modal.classList.add("hidden"); }
 
@@ -100,6 +102,17 @@ function tick() {
 
   countdownEl.textContent = `Day ${lastUnlocked + 1} unlocks in ${pad(h)}:${pad(m)}:${pad(s)}`;
 }
+
+// ---------- Picture popup ----------
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+function showPic(src) {
+  lightboxImg.src = src;
+  lightbox.classList.remove("hidden");
+}
+
+lightbox.addEventListener("click", () => lightbox.classList.add("hidden"));
 
 tick();
 setInterval(tick, 1000);
