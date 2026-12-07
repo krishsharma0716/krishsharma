@@ -72,19 +72,19 @@ const DAYS = {
 
       <div class = "clover">
             <img src="tulip-species.jpg" alt = "tulip :p">
-            <button class = "leaf" data-leaf = "0" style="top:0; left:50%; width: 22%; height:30%; rotate: 0deg;"></button>
-            <button class = "leaf" data-leaf = "1" style="top:2%; left:20%; width: 15%; height:20%; rotate:-45deg;"></button>
-            <button class = "leaf" data-leaf = "2" style="top:65%; left:85%; width: 20%; height:25%; rotate:-115deg;"></button>
-            <button class = "leaf" data-leaf = "3" style="top:60%; left:50%; width: 22%; height:30%; rotate:0deg;"></button>
-            <button class = "leaf" data-leaf = "4" style="top:60%; left:60%; width: 23%; height:25%; rotate:125deg;"></button>
-            <button class = "leaf" data-leaf = "5" style="top:30%; left:70%; width: 22%; height:30%; rotate:45deg;"></button>
+            <button class = "leaf" data-leaf = "0" style="top:0; left:40%; width: 22%; height:40%; rotate: 0deg;"></button>
+            <button class = "leaf" data-leaf = "1" style="top:0%; left:23%; width: 15%; height:50%; rotate:-45deg;"></button>
+            <button class = "leaf" data-leaf = "2" style="top:40%; left:20%; width: 20%; height:45%; rotate:-115deg;"></button>
+            <button class = "leaf" data-leaf = "3" style="top:57%; left:45%; width: 10%; height:40%; rotate:0deg;"></button>
+            <button class = "leaf" data-leaf = "4" style="top:45%; left:60%; width: 20%; height:34%; rotate:125deg;"></button>
+            <button class = "leaf" data-leaf = "5" style="top:0%; left:68%; width: 10%; height:40%; rotate:45deg;"></button>
       </div>
 
       <img id = "petal-pic" class = "hidden" alt = "">
     `,
 
     init() {
-      const pics = ["pic - 1.jpg", "pic - 2.jpg", "pic - 3.jpg", "pic - 4.jpg", "pic - 5.jpg", "pic - 6.jpg"];
+      const pics = ["pic - 1.jpeg", "pic - 2.jpeg", "pic - 3.jpeg", "pic - 4.jpeg", "pic - 5.jpeg", "pic - 6.jpeg"];
       const picEl = document.getElementById("petal-pic");
 
       document.querySelectorAll(".leaf").forEach((leaf) => {
