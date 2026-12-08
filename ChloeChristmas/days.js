@@ -118,4 +118,12 @@ const DAYS = {
           });
         }
     },
+    7:{
+      title:"Day 7: Let There Be Light",
+      html:`
+      <p>"A new base for your lamp :p"</p>
+<div class = "lamp">
+<img src = "Screenshot 2026-12-07 at 10.54.17 PM.png" alt = "lamp base">
+</div>`
+    },
 };
