@@ -139,7 +139,7 @@ h1 {
 }
 
 /* ---------- Speech bubble over an image ---------- */
-.textpop {
+.speech {
   position: absolute;            /* sits on top of the image inside .clover */
   top: 5%;
   left: 50%;

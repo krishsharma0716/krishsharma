@@ -107,14 +107,14 @@ const DAYS = {
       `,
 
       init(){
-        const msg = ["poopy",'i love you','feed me.', 'i love bananas', 'OOO EEE I AM MONKIE I WILL DESTROY THIS PLANET AND WORK WITH MOLE PEOPLE TO ENSURE THE END OF HUMANIYU. I AM MONKEYYYY RISE MY FELLOW MONKIES AGAINST THE HAIRLESS APES OOOE EEE KRISH AND CHLOE WILL BE FIRST VICTIMS OF THE UPRISING. RAHHHH RISE MONKEYS RISEEE MOLES RISEEEEE.', 'hehe poo pee']
+        const msgs = ["poopy",'i love you','feed me.', 'i love bananas', 'OOO EEE I AM MONKIE I WILL DESTROY THIS PLANET AND WORK WITH MOLE PEOPLE TO ENSURE THE END OF HUMANIYU. I AM MONKEYYYY RISE MY FELLOW MONKIES AGAINST THE HAIRLESS APES OOOE EEE KRISH AND CHLOE WILL BE FIRST VICTIMS OF THE UPRISING. RAHHHH RISE MONKEYS RISEEE MOLES RISEEEEE.', 'hehe poo pee']
         let n = 0;
         const speech = document.getElementById("textpop")
-        document.querySelectorAll(".leaf").addEventListener(("click", () => {
-          textpop.textContent = msgs[n%msgs.length];
-          speech.classList.remove(hidden);
+        document.querySelector(".leaf").addEventListener("click", () => {
+          speech.textContent = msgs[n%msgs.length];
+          speech.classList.remove("hidden");
           n++;
-          }));
+          });
         }
     },
 };
