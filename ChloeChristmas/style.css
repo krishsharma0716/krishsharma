@@ -137,3 +137,21 @@ h1 {
   border-radius: 10px;
   animation: pop 0.3s ease-out;       /* reuses your clover pop animation */
 }
+
+/* ---------- Speech bubble over an image ---------- */
+.textpop {
+  position: absolute;            /* sits on top of the image inside .clover */
+  top: 5%;
+  left: 50%;
+  translate: -50% 0;             /* centers it horizontally */
+  max-width: 85%;
+  background: white;
+  color: #222;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 2;                    /* above the image */
+  pointer-events: none;          /* taps go through the bubble to the button */
+  animation: pop 0.3s ease-out;
+}

@@ -65,9 +65,9 @@ const DAYS = {
     <img src="Screenshot 2026-12-03 at 11.03.58 PM.png" alt="Code">
     `
   },
-  5:{
-    title:"Day 5: A flower for ze Chloe",
-    html:`
+  5: {
+    title: "Day 5: A flower for ze Chloe",
+    html: `
       <p>Tap each tulip petal for a prize!</p>
 
       <div class = "clover">
@@ -95,5 +95,26 @@ const DAYS = {
         });
       });
     }
-  }
+  },
+    6:{
+      title:"Day 6: Baby Monkey, as requested...",
+      html:`
+      <img src="20themorning-nl-lwtk-articleLarge.jpg.avif" alt="baby monkie">
+      <div class = "monkey">
+        <p id = "textpop" class ="hidden"></p>
+        <button class = "leaf" style = "top:10%; left:20%; width:40%; height:40%;"></button>
+      </div>
+      `,
+
+      init(){
+        const msg = ["poopy",'i love you','feed me.', 'i love bananas', 'OOO EEE I AM MONKIE I WILL DESTROY THIS PLANET AND WORK WITH MOLE PEOPLE TO ENSURE THE END OF HUMANIYU. I AM MONKEYYYY RISE MY FELLOW MONKIES AGAINST THE HAIRLESS APES OOOE EEE KRISH AND CHLOE WILL BE FIRST VICTIMS OF THE UPRISING. RAHHHH RISE MONKEYS RISEEE MOLES RISEEEEE.', 'hehe poo pee']
+        let n = 0;
+        const speech = document.getElementById("textpop")
+        document.querySelectorAll(".leaf").addEventListener(("click", () => {
+          textpop.textContent = msgs[n%msgs.length];
+          speech.classList.remove(hidden);
+          n++;
+          }));
+        }
+    },
 };

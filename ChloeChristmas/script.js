@@ -116,3 +116,14 @@ lightbox.addEventListener("click", () => lightbox.classList.add("hidden"));
 
 tick();
 setInterval(tick, 1000);
+
+//----- Monkey -----
+const textBox = document.getElementById("textBox");
+const msgBox = document.getElementById("msgBox");
+
+function showTextBox() {
+  msgBox.textContent = "Poopy Fart Face";
+  textBox.classList.remove("hidden");
+}
+
+textBox.addEventListener("click", () => showTextBox());
