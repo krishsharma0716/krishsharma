@@ -102,8 +102,8 @@ const DAYS = {
       <p>"TAP MONKEY"</p>
       <div class = "clover">
         <img src="20themorning-nl-lwtk-articleLarge.jpg.avif" alt="baby monkie">
-        <p id = "textpop" class ="hidden"></p>
-        <button class = "leaf" style = "top:10%; left:20%; width:40%; height:40%;"></button>
+        <p id = "textpop" class ="speech hidden"></p>
+        <button class = "leaf" style = "top:30%; left:10%; width:40%; height:40%;"></button>
       </div>
       `,
 
