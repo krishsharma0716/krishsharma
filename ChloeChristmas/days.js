@@ -99,8 +99,9 @@ const DAYS = {
     6:{
       title:"Day 6: Baby Monkey, as requested...",
       html:`
-      <img src="20themorning-nl-lwtk-articleLarge.jpg.avif" alt="baby monkie">
-      <div class = "monkey">
+      <p>"TAP MONKEY"</p>
+      <div class = "clover">
+        <img src="20themorning-nl-lwtk-articleLarge.jpg.avif" alt="baby monkie">
         <p id = "textpop" class ="hidden"></p>
         <button class = "leaf" style = "top:10%; left:20%; width:40%; height:40%;"></button>
       </div>
