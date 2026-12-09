@@ -129,7 +129,7 @@ const DAYS = {
     8:{
     title:"Day 8: One Large Pizza Pie Please!.",
       html:`
-      <img src = https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.facebook.com%2FWagonWheelSmokehouse78852%2Fposts%2Fwe-tried-the-biggest-pizza-in-texas-and-its-in-san-antonio-it-was-soooooo-good-m%2F823882079964802%2F&ved=0CBcQjRxqFwoTCIDqvZK6xZgDFQAAAAAdAAAAABBB&opi=89978449 alt = "big ahh pizza">
+      <img src = sddefault.jpg alt = "big ahh pizza">
       <p>One slice of pizza on me anywhere in the world at anytime :P</p>
       <p>pickup line: Are you a pizza? Because I'm cheesed to meet you! (Please unblock me its been 6 years)</p>
       `
