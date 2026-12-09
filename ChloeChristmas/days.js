@@ -122,9 +122,9 @@ const DAYS = {
       title:"Day 7: Let There Be Light",
       html:`
       <p>"A new base for your lamp :p"</p>
-<div class = "lamp">
-<img src = "Screenshot 2026-12-07 at 10.54.17 PM.png" alt = "lamp base">
-</div>`
+      <div class = "lamp">
+      <img src = "Screenshot 2026-12-07 at 10.54.17 PM.png" alt = "lamp base">
+      </div>`
     },
     8:{
     title:"Day 8: One Large Pizza Pie Please!.",
@@ -139,5 +139,5 @@ const DAYS = {
     html:`
     <p>One suprise date when I am back on me! Lets organize a Friday / Saturday we are free and I will surpise you with most wonderous explorations</p>
     `
-  }
+  },
 };
