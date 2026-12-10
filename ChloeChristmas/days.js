@@ -140,4 +140,14 @@ const DAYS = {
     <p>One suprise date when I am back on me! Lets organize a Friday / Saturday we are free and I will surpise you with most wonderous explorations</p>
     `
   },
+  10:
+    {
+      title:"Day 10: Some Motivation Before Finals",
+      html:`
+      <img src = "IMG_1484.jpeg" alt = "wise dog">
+      <p>Hello... I am the wise dog... I bestow on you the best blessings this finals season...</p>
+      <p>The wise dog also says.. be nice to boyfriend.. otherwise you will be cursed for like a bajillion years...</p>
+      <p>woof.... awoo....</p>
+      `
+    },
 };
