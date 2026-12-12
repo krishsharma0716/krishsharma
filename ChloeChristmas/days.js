@@ -150,4 +150,16 @@ const DAYS = {
       <p>woof.... awoo....</p>
       `
     },
+  11:{
+    title:"Day 11: La Burn Dih Mouse Choc",
+    html:`
+      <img src = "IMG_1503.HEIC" alt = "wise dog">
+    `
+  },
+  12:{
+    title:"Day 12: Michy Duh",
+    html:`
+    chicken nuggs on me bruh ts ts
+    `
+  },
 };
