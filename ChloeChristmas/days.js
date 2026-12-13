@@ -162,4 +162,11 @@ const DAYS = {
     chicken nuggs on me bruh ts ts
     `
   },
+  13:{
+    title:"Day 13: Evil Like Friday 13",
+    html:`
+    <img src="hf_20261213_043135_35d29256-2f21-48dd-90a6-33e00446f7c9.png" alt="evil dog">
+    <p>Evil dog... to compensate, free percy pig on me</p>
+    `
+  }
 };
